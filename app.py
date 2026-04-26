@@ -8,7 +8,7 @@ app = Flask(__name__)
 # Load model + label encoder
 # -------------------------------
 model = joblib.load("model_classificaiton.pkl")
-smoke_encoder = joblib.load("label_encoder.pkl")
+smoke_encoder = joblib.load("label_encorder.pkl")
 
 print("Model and Encoder loaded successfully!")
 
